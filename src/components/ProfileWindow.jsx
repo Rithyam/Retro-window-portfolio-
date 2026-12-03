@@ -7,7 +7,7 @@ export function ProfileWindow({ onOpenWindow }) {
       {/* 220x220px Windows Picture and Fax Viewer style frame */}
       <figure className="xp-profile-frame" aria-label="Cartoon profile portrait of Rithyam Pathak">
         <img
-          src="/avatar.png"
+          src="./avatar.png"
           alt="Cartoon portrait of Rithyam Pathak"
           width="220"
           height="220"

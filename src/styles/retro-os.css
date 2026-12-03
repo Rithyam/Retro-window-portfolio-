@@ -91,7 +91,10 @@ button {
   position: relative;
   flex: 1;
   overflow: hidden;
-  background: #3a6ea5 url("/assets/bliss-wallpaper.jpg") center / cover no-repeat;
+  background-color: #3a6ea5;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
 }
 
 .xp-desktop:focus {

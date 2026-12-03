@@ -28,7 +28,7 @@ export function Taskbar({
           {/* Top header with classic 48x48px glossy white-bordered square user avatar box */}
           <div className="xp-start-header">
             <div className="xp-start-avatar">
-              <img src="/avatar.png" alt="Rithyam Pathak" width="48" height="48" />
+              <img src="./avatar.png" alt="Rithyam Pathak" width="48" height="48" />
             </div>
             <div className="xp-start-username">
               <strong>Rithyam Pathak</strong>
@@ -87,7 +87,7 @@ export function Taskbar({
                 </a>
               </li>
               <li>
-                <a role="menuitem" href="/assets/Rithyam_Pathak_Resume.pdf" download>
+                <a role="menuitem" href="./assets/Rithyam_Pathak_Resume.pdf" download>
                   Download Resume
                 </a>
               </li>

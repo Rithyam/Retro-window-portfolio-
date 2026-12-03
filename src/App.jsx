@@ -81,7 +81,7 @@ function DesktopShell() {
           <div className="xp-welcome-divider" />
           <button type="button" className="xp-welcome-user" onClick={() => setLoggedOff(false)}>
             <span className="xp-welcome-avatar">
-              <img src="/avatar.png" alt="Rithyam Pathak" width="64" height="64" />
+              <img src="./avatar.png" alt="Rithyam Pathak" width="64" height="64" />
             </span>
             <span className="xp-welcome-name">
               <strong>Rithyam Pathak</strong>
@@ -100,7 +100,13 @@ function DesktopShell() {
         Skip to desktop
       </a>
 
-      <main id="desktop" ref={desktopRef} className="xp-desktop" tabIndex={-1}>
+      <main
+        id="desktop"
+        ref={desktopRef}
+        className="xp-desktop"
+        style={{ backgroundImage: 'url("./assets/bliss-wallpaper.jpg")' }}
+        tabIndex={-1}
+      >
         <DesktopIcons onOpenWindow={openWindow} />
 
         {windows.map((win) => (

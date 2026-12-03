@@ -87,7 +87,7 @@ export function AiTwinMessenger() {
       {/* Left Sidebar */}
       <aside className="xp-msn-sidebar">
         <div className="xp-msn-avatar-card">
-          <img src="/avatar.png" alt="Rithyam Pathak AI Twin" width="120" height="120" />
+          <img src="./avatar.png" alt="Rithyam Pathak AI Twin" width="120" height="120" />
           <span className="xp-online-badge">
             <span className="xp-online-dot" aria-hidden="true" />
             ONLINE

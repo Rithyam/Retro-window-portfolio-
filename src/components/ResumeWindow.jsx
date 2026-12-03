@@ -6,7 +6,7 @@ export function ResumeWindow() {
     <div className="xp-resume-body">
       <div className="xp-toolbar-strip">
         <span className="xp-toolbar-title">Rithyam_Pathak_Resume.pdf</span>
-        <a className="xp-btn xp-btn-primary" href="/assets/Rithyam_Pathak_Resume.pdf" download>
+        <a className="xp-btn xp-btn-primary" href="./assets/Rithyam_Pathak_Resume.pdf" download>
           Download PDF
         </a>
       </div>
